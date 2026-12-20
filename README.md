@@ -8,7 +8,7 @@
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/h%C3%A4mz%C3%A5-%C3%B8s%C3%A4m%C3%A3-018a212a7/" target="_blank">
+<a href="https://www.linkedin.com/in/hamza-osama-8a70b2456?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
